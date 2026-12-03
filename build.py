@@ -1,5 +1,5 @@
 #!/usr/bin/env python3
-"""Build the 603 Technologies static site.
+"""Build the King's Pine Technologies static site.
 
 Assembles src/partials/{base,header,footer}.html with each page in src/pages/
 and writes the result to site/, which nginx serves. Header and footer live in
@@ -13,7 +13,7 @@ from pathlib import Path
 ROOT = Path(__file__).resolve().parent
 SRC = ROOT / "src"
 OUT = ROOT / "site"
-DOMAIN = "https://603technologies.com"
+DOMAIN = "https://kingspine.app"
 
 
 def short_hash(path: Path) -> str:

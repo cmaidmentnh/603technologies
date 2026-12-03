@@ -1,4 +1,4 @@
 User-agent: *
 Allow: /
 
-Sitemap: https://603technologies.com/sitemap.xml
+Sitemap: https://kingspine.app/sitemap.xml
