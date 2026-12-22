@@ -83,7 +83,7 @@ def main():
     lines = ['<?xml version="1.0" encoding="UTF-8"?>',
              '<urlset xmlns="http://www.sitemaps.org/schemas/sitemap/0.9">']
     for url, priority in sitemap_urls:
-        lines.append(f"  <url><loc>{url}</loc><lastmod>2026-11-27</lastmod>"
+        lines.append(f"  <url><loc>{url}</loc><lastmod>2026-12-22</lastmod>"
                      f"<priority>{priority}</priority></url>")
     lines.append("</urlset>")
     (OUT / "sitemap.xml").write_text("\n".join(lines) + "\n")
